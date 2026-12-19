@@ -30,7 +30,7 @@ let userSchema=mongoose.Schema({
       type:String,
       required:[true,"Address is required"]   
     }
-},{timestamp:true});
+},{timestamps:true});
 
 
 let UserModel=mongoose.model("User",userSchema);

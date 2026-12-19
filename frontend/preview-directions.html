@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HarvestBridge — Colour Direction Preview</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', system-ui, -apple-system, sans-serif; background: #F5F5F4; color: #1E1B26; padding: 40px 20px; }
+  .page-wrap { max-width: 1100px; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 60px; }
+  header h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -0.04em; margin-bottom: 8px; }
+  header p { color: #666; font-size: 1.05rem; }
+  .directions { display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; }
+  .card { width: 340px; background: #fff; border-radius: 24px; border: 1px solid #E7E5E4; overflow: hidden; box-shadow: 0 20px 40px -10px rgba(0,0,0,0.06); transition: transform .25s; }
+  .card:hover { transform: translateY(-4px); }
+  .swatches { display: flex; padding: 20px 24px 12px; gap: 10px; }
+  .swatch { flex: 1; height: 78px; border-radius: 14px; position: relative; border: 1px solid rgba(0,0,0,0.06); }
+  .swatch-label { position: absolute; bottom: 8px; left: 12px; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.05em; color: rgba(255,255,255,0.9); text-transform: uppercase; text-shadow: 0 1px 2px rgba(0,0,0,0.25); }
+  .swatch-label.light { color: #1E1B26; text-shadow: none; }
+  .content { padding: 16px 24px 24px; }
+  .tag { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 10px; display: inline-block; }
+  .name { font-size: 1.25rem; font-weight: 800; margin-bottom: 10px; letter-spacing: -0.02em; }
+  .desc { font-size: 0.92rem; color: #666; line-height: 1.55; margin-bottom: 18px; }
+  .hero-preview { height: 220px; border-radius: 20px; overflow: hidden; margin-bottom: 16px; position: relative; display: flex; align-items: flex-end; justify-content: flex-end; padding: 24px; color: #fff; font-family: 'Outfit', serif; }
+  .hero-preview h2 { font-size: 1.5rem; font-weight: 800; line-height: 1.1; width: 65%; }
+  .hero-preview .cta { position: absolute; bottom: 24px; right: 24px; margin-top: 12px; }
+  .tags-row { margin-bottom: 10px; }
+  .pill { display: inline-block; font-size: 0.68rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; margin-right: 6px; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="page-wrap">
+  <header>
+    <h1>HarvestBridge</h1>
+    <p>Colour Direction Preview — Choose the identity for the redesign</p>
+  </header>
+  <div class="directions">
+    <!-- Direction A -->
+    <article class="card dir-a">
+      <div class="hero-preview" style="background: linear-gradient(135deg, #1A0B2E 0%, #312049 55%, #1A0B2E 100%);">
+        <div style="position:absolute;bottom:24px;right:24px;">
+          <span class="pill" style="background:rgba(26,11,46,0.15);color:#1A0B2E;border:1px solid rgba(26,11,46,0.2);">Primary</span>
+          <span class="pill" style="background:rgba(163,230,53,0.2);color:#65A30D;border:1px solid rgba(163,230,53,0.3);">Accent</span>
+          <span class="pill" style="background:rgba(245,158,11,0.18);color:#B45309;border:1px solid rgba(245,158,11,0.25);">Secondary</span>
+        </div>
+        <h2 style="position:absolute;bottom:24px;left:24px;font-size:1.5rem;font-weight:800;line-height:1.1;width:65%;color:#fff;">Rescue Fresh Surplus.</h2>
+      </div>
+      <div class="content">
+        <span class="tag" style="color:#A3E635;">Direction A · Midnight Citrus</span>
+        <div class="name">Deep Plum · Electric Lime · Warm Amber</div>
+        <p class="desc">Sophisticated, unexpected, and visually striking. Deep midnight plum conveys luxury and trust; electric lime injects contemporary energy and freshness.</p>
+        <div class="tags-row">
+          <span class="pill" style="background:rgba(26,11,46,0.1);color:#1A0B2E;border:1px solid rgba(26,11,46,0.15);">Primary #1A0B2E</span>
+          <span class="pill" style="background:rgba(163,230,53,0.15);color:#65A30D;border:1px solid rgba(163,230,53,0.25);">Accent #A3E635</span>
+          <span class="pill" style="background:rgba(245,158,11,0.12);color:#B45309;border:1px solid rgba(245,158,11,0.2);">Secondary #F59E0B</span>
+        </div>
+        <div class="swatches">
+          <div class="swatch" style="background:#1A0B2E;"><div class="swatch-label">Primary #1A0B2E</div></div>
+          <div class="swatch" style="background:#A3E635;"><div class="swatch-label light">Accent #A3E635</div></div>
+          <div class="swatch" style="background:#F59E0B;"><div class="swatch-label">Secondary #F59E0B</div></div>
+          <div class="swatch" style="background:#FAF9F6;"><div class="swatch-label light">Background #FAF9F6</div></div>
+          <div class="swatch" style="background:#1E1B26;"><div class="swatch-label light">Text #1E1B26</div></div>
+        </div>
+      </div>
+    </article>
+    <!-- Direction B -->
+    <article class="card dir-b">
+      <div class="hero-preview" style="background: linear-gradient(135deg, #1F2937 0%, #374151 55%, #1F2937 100%);">
+        <div style="position:absolute;bottom:24px;right:24px;">
+          <span class="pill" style="background:rgba(31,41,55,0.15);color:#1F2937;border:1px solid rgba(31,41,55,0.2);">Primary</span>
+          <span class="pill" style="background:rgba(249,115,22,0.2);color:#C2410C;border:1px solid rgba(249,115,22,0.3);">Accent</span>
+          <span class="pill" style="background:rgba(236,72,153,0.18);color:#BE185D;border:1px solid rgba(236,72,153,0.25);">Secondary</span>
+        </div>
+        <h2 style="position:absolute;bottom:24px;left:24px;font-size:1.5rem;font-weight:800;line-height:1.1;width:65%;color:#fff;">Rescue Fresh Surplus.</h2>
+      </div>
+      <div class="content">
+        <span class="tag" style="color:#F97316;">Direction B · Slate &amp; Ember</span>
+        <div class="name">Charcoal Slate · Vivid Orange · Raspberry</div>
+        <p class="desc">Modern and editorial. Charcoal slate communicates trust and professionalism; vivid orange stimulates appetite and action. A contemporary startup aesthetic.</p>
+        <div class="tags-row">
+          <span class="pill" style="background:rgba(31,41,55,0.1);color:#1F2937;border:1px solid rgba(31,41,55,0.15);">Primary #1F2937</span>
+          <span class="pill" style="background:rgba(249,115,22,0.15);color:#C2410C;border:1px solid rgba(249,115,22,0.25);">Accent #F97316</span>
+          <span class="pill" style="background:rgba(236,72,153,0.15);color:#BE185D;border:1px solid rgba(236,72,153,0.2);">Secondary #EC4899</span>
+        </div>
+        <div class="swatches">
+          <div class="swatch" style="background:#1F2937;"><div class="swatch-label light">Primary #1F2937</div></div>
+          <div class="swatch" style="background:#F97316;"><div class="swatch-label light">Accent #F97316</div></div>
+          <div class="swatch" style="background:#EC4899;"><div class="swatch-label light">Secondary #EC4899</div></div>
+          <div class="swatch" style="background:#F9FAFB;"><div class="swatch-label">Background #F9FAFB</div></div>
+          <div class="swatch" style="background:#111827;"><div class="swatch-label light">Text #111827</div></div>
+        </div>
+      </div>
+    </article>
+    <!-- Direction C -->
+    <article class="card dir-c">
+      <div class="hero-preview" style="background: linear-gradient(135deg, #0F4C5C 0%, #16656F 55%, #0F4C5C 100%);">
+        <div style="position:absolute;bottom:24px;right:24px;">
+          <span class="pill" style="background:rgba(15,76,92,0.15);color:#0F4C5C;border:1px solid rgba(15,76,92,0.2);">Primary</span>
+          <span class="pill" style="background:rgba(233,196,106,0.2);color:#926A1E;border:1px solid rgba(233,196,106,0.3);">Accent</span>
+          <span class="pill" style="background:rgba(187,55,84,0.18);color:#9E2A45;border:1px solid rgba(187,55,84,0.25);">Secondary</span>
+        </div>
+        <h2 style="position:absolute;bottom:24px;left:24px;font-size:1.5rem;font-weight:800;line-height:1.1;width:65%;color:#fff;">Rescue Fresh Surplus.</h2>
+      </div>
+      <div class="content">
+        <span class="tag" style="color:#E9C46A;">Direction C · Deep Teal &amp; Gold</span>
+        <div class="name">Deep Teal · Soft Gold · Dusty Rose</div>
+        <p class="desc">Elegant and refined. Deep teal evokes trust and nourishment; soft gold signals premium quality. A polished, international feel with balanced, harmonious tones.</p>
+        <div class="tags-row">
+          <span class="pill" style="background:rgba(15,76,92,0.1);color:#0F4C5C;border:1px solid rgba(15,76,92,0.15);">Primary #0F4C5C</span>
+          <span class="pill" style="background:rgba(233,196,106,0.18);color:#926A1E;border:1px solid rgba(233,196,106,0.25);">Accent #E9C46A</span>
+          <span class="pill" style="background:rgba(187,55,84,0.15);color:#9E2A45;border:1px solid rgba(187,55,84,0.2);">Secondary #BB3754</span>
+        </div>
+        <div class="swatches">
+          <div class="swatch" style="background:#0F4C5C;"><div class="swatch-label light">Primary #0F4C5C</div></div>
+          <div class="swatch" style="background:#E9C46A;"><div class="swatch-label">Accent #E9C46A</div></div>
+          <div class="swatch" style="background:#BB3754;"><div class="swatch-label light">Secondary #BB3754</div></div>
+          <div class="swatch" style="background:#FAF7F2;"><div class="swatch-label">Background #FAF7F2</div></div>
+          <div class="swatch" style="background:#0B2A34;"><div class="swatch-label light">Text #0B2A34</div></div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div style="max-width: 700px; margin: 60px auto; background: #fff; padding: 32px; border-radius: 20px; border: 1px solid #E7E5E4;">
+    <h3 style="font-size: 1.1rem; margin-bottom: 14px;">How to choose</h3>
+    <ul style="color: #555; line-height: 1.8; padding-left: 20px;">
+      <li><strong>Direction A (Midnight Citrus)</strong> — Most striking and contemporary. Best if you want the site to feel premium, bold, and unlike a typical college project. High contrast, memorable.</li>
+      <li><strong>Direction B (Slate &amp; Ember)</strong> — Modern editorial / startup look. Trustworthy charcoal with energetic orange. Very "current" web design.</li>
+      <li><strong>Direction C (Deep Teal &amp; Gold)</strong> — Elegant, refined, harmonious. Softer and more traditional-premium; safer but less visually disruptive.</li>
+    </ul>
+    <p style="margin-top: 18px; font-size: 0.9rem; color: #888;">Open this file in your browser to compare. Reply with "A", "B", or "C" (or describe a tweak) and I'll lock it into theme.css and rebuild the full redesign.</p>
+  </div>
+</div>
+</body>
+</html>

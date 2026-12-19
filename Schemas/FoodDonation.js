@@ -1,4 +1,5 @@
 const mongoose = require('mongoose');
+
 let foodDonationSchema = mongoose.Schema({
     foodName: {
         type: String,
@@ -11,15 +12,12 @@ let foodDonationSchema = mongoose.Schema({
     quantity: {
         type: Number,
         required: [true, "Please enter quantity"],
-        min: [20, "Quantity must be at least 20"]
+        min: [1, "Quantity must be at least 1"]
     },
     unit: {
         type: String,
         enum: ["kg", "packets", "plates"],
         required: true
-    },
-    description: {
-        type: String
     },
     expiryDate: {
         type: Date,
